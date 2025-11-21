@@ -5,7 +5,7 @@ def main():
     """Main function to run the Caesar Cipher CLI."""
     print(text2art("Caesar Cipher",))
     print("Enter '-caesar' to quit!")
-    print("================================================================")
+    print("===========================================================================")
 
     # To handle the exit case
     def end():
@@ -34,7 +34,7 @@ def main():
     # Get the shift key from the user
     while True:
         try:
-            key = int(input("Enter the shift key (a whole number): "))
+            key = int(input("Enter the shift key (Integer): "))
             break
         except ValueError:
             print("Invalid key. Please enter a whole number.")
@@ -47,7 +47,7 @@ def main():
     # Print the result
     print(f"\n--- Result {"Decrpyted" if mode=="d" else "Encrypted"} Message---")
     print(result)
-    print( "-----------------------------------------------------")
+    print( "---------------------------------------------------------------------------")
 
 if __name__ == "__main__":
     main()
